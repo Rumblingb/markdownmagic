@@ -1,0 +1,8 @@
+name: markdownmagic
+description: GitHub-flavored markdown tools — tables, TOC builder, GFM preview.
+version: 1.0.0
+command: python
+args:
+  - server.py
+env:
+  PROL_AGENTPAY_DEMO: "PROL_AGENTPAY_DEMO"
